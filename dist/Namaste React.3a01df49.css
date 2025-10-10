@@ -1,0 +1,84 @@
+.header {
+  justify-content: space-between;
+  display: flex;
+}
+
+.title {
+  color: green;
+  padding: 0 40px;
+  font-size: 40px;
+}
+
+.nav-items {
+  padding: 0 40px;
+}
+
+.nav-items > ul {
+  font-size: 20px;
+  list-style-type: none;
+  display: flex;
+}
+
+.nav-items > ul > li {
+  margin: 10px;
+  padding: 10px;
+}
+
+.card {
+  border: solid;
+  justify-content: space-between;
+  align-items: center;
+  width: 800px;
+  height: 100px;
+  padding: 15px 20px;
+  display: flex;
+}
+
+.card1 {
+  flex: 1;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+
+.card1 > img {
+  object-fit: cover;
+  border-radius: 8px;
+  width: 100px;
+  height: 100px;
+  margin-right: 20px;
+}
+
+.card1-info {
+  flex-direction: column;
+  flex: 1;
+  display: flex;
+}
+
+.card1-info > h4 {
+  margin: 0;
+}
+
+.price-per {
+  margin: 5px 0;
+}
+
+.card1-price > h4 {
+  margin: 0;
+}
+
+.body {
+  padding: 40px;
+}
+
+.container, .calculation {
+  justify-content: space-between;
+  display: flex;
+}
+
+.summary {
+  border: solid;
+  width: 350px;
+  padding: 10px;
+}
+/*# sourceMappingURL=Namaste React.3a01df49.css.map */

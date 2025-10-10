@@ -2,8 +2,8 @@
   "name": "namaste-react",
   "version": "1.0.0",
   "description": "Begginner React ",
-  "main": "app.js",
   "scripts": {
+    "start": "parcel index.html",
     "test": "jest"
   },
   "repository": {
@@ -61,6 +61,8 @@
     "picocolors": "^1.1.1",
     "picomatch": "^2.3.1",
     "postcss-value-parser": "^4.2.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
     "react-refresh": "^0.16.0",
     "regenerator-runtime": "^0.14.1",
     "safe-buffer": "^5.2.1",
